@@ -14,6 +14,7 @@ is this good enough for emgage front-end dev docs?
 | 2 |   |   |   |   |   |   |   |   |   |   |   |   |
 | 3 |   |   |   |   |   |   |   |   |   |   |   |   |
 | 4 |   |   |   |   |   |   |   |   |   |   |   |   |
+| 5 |   |   |   |   |   |   |   |   |   |   |   |   |
 
 `this is code`
 
