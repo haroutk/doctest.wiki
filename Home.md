@@ -11,3 +11,7 @@ is this good enough for emgage front-end dev docs?
 
 # h1 heading
 ## h2 heading
+
+[link text](url)
+
+take me to [h1 heading]()
