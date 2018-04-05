@@ -8,7 +8,12 @@ is this good enough for emgage front-end dev docs?
   * sub two two
 
 
-
+| A | B | C | D | E | F | G | H | I | J | K | L | M |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 |   |   |   |   |   |   |   |   |   |   |   |   |
+| 2 |   |   |   |   |   |   |   |   |   |   |   |   |
+| 3 |   |   |   |   |   |   |   |   |   |   |   |   |
+| 4 |   |   |   |   |   |   |   |   |   |   |   |   |
 
 `this is code`
 
@@ -48,14 +53,22 @@ write some stuff
 
 # one hash
 
-## two hash
+[create an anchor](#onehashtag)
 
-### three hash
+[to three hash](#three-hash)
+
+[to two hash](#Two-Hash)
+# onehashtag
+
+
+## Two-Hash
+
+### three-hash
 
 #### four hash
 
 
-write some stuff
+~~write some stuff~~
 
 write some stuff
 
